@@ -88,3 +88,10 @@ Install the goSemantically adds-on in your Google Docs enviroment
 ## Project Logo
 ![Logo](image/logo.png)
 
+## Research project page
+
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-Project_page-efc04b?style=for-the-badge&logo=huggingface)](https://huggingface.co/spaces/BukhariLab/goSemantically) [Bukhari Lab Research Atlas](https://huggingface.co/spaces/BukhariLab/ResearchAtlas) · [Lab portfolio](https://github.com/bukharilab)
+
+**Trustworthy AI by Design — from data to deployment and beyond.**
+
+This public project documents a socio-technical approach to democratizing biomedical content authoring and sharing through collective expertise, semantic representation and collaborative publishing.
