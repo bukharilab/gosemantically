@@ -95,3 +95,12 @@ Install the goSemantically adds-on in your Google Docs enviroment
 **Trustworthy AI by Design — from data to deployment and beyond.**
 
 This public project documents a socio-technical approach to democratizing biomedical content authoring and sharing through collective expertise, semantic representation and collaborative publishing.
+
+## Explore this research
+
+<a href="https://huggingface.co/spaces/BukhariLab/goSemantically"><img src="https://github.com/bukharilab/gosemantically/raw/refs/heads/main/image/logo.png" width="250" alt="goSemantically project identity"></a>
+
+[![Hugging Face project](https://img.shields.io/badge/Hugging_Face-Project-DBA238?style=flat&logo=huggingface&logoColor=white)](https://huggingface.co/spaces/BukhariLab/goSemantically) [![Research Atlas](https://img.shields.io/badge/Research-Atlas-1D6670?style=flat&logo=huggingface&logoColor=white)](https://huggingface.co/spaces/BukhariLab/ResearchAtlas)
+
+- [![YouTube](https://img.shields.io/badge/Watch-YouTube-BB2020?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=HlaESFEKpdA) [Semantically: web framework for structured biomedical publishing](https://www.youtube.com/watch?v=HlaESFEKpdA)
+- [![YouTube](https://img.shields.io/badge/Watch-YouTube-BB2020?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=mfSvVKZRD_I) [Semantically: teaser](https://www.youtube.com/watch?v=mfSvVKZRD_I)
