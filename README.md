@@ -1,3 +1,45 @@
+<div align="center">
+<img src="image/logo.png" width="240" alt="goSemantically logo">
+
+# goSemantically
+### Human-machine semantic intelligence for biomedical publishing
+
+**Flagship research program · NSF-supported semantic biomedical content authoring**
+
+[Bukhari Lab](https://github.com/bukharilab) · [Research](https://bukharilab.org/) · [AI-ready data foundations](https://github.com/bukharilab/AI-Ready-Data)
+</div>
+
+## Why semantics matter
+Biomedical information is often human-readable but difficult for software to interpret. Our research develops ontology-guided annotation and structured publication workflows, integrating automated recommendations with expert knowledge. goSemantically is the decentralized Google Docs implementation; the broader Semantically research program includes expert recommendation and knowledge graph methods.
+
+```mermaid
+flowchart LR
+ A[Biomedical text] --> B[Ontology-linked concepts]
+ B --> C[Personalized expert input]
+ C --> D[Structured publication]
+ D --> E[HTML and JSON-LD]
+ E --> F[Context-aware discovery]
+ classDef teal fill:#d9f1ee,stroke:#087d80,color:#12313c;
+ class B,C,D teal;
+```
+
+## Selected publications across the research program
+
+| Year | Paper |
+|---:|---|
+| 2024 | [A socio-technical approach to trustworthy semantic biomedical content generation and sharing](https://doi.org/10.1016/j.ins.2024.120441) — Information Sciences |
+| 2023 | [A Decentralized Environment for Biomedical Semantic Content Authoring and Publishing](https://doi.org/10.1007/978-3-031-25380-5_6) — ICWE Workshops |
+| 2023 | [Personalized Semantic Annotation Recommendations on Biomedical Content](https://scholar.google.com/scholar?q=Personalized+Semantic+Annotation+Recommendations+on+Biomedical+Content) — HEALTHINF |
+| 2023 | [Enhancing Biomedical Semantic Annotations through a Knowledge Graph-Based Approach](https://scholar.google.com/scholar?q=Enhancing+Biomedical+Semantic+Annotations+through+a+Knowledge+Graph-Based+Approach) — FLAIRS |
+| 2022 | [Proficient Annotation Recommendation in a Biomedical Content Authoring Environment](https://scholar.google.com/scholar?q=Proficient+Annotation+Recommendation+in+a+Biomedical+Content+Authoring+Environment) — KGSWC |
+| 2022 | [Biomedical scholarly article editing and sharing using holistic semantic uplifting approach](https://scholar.google.com/scholar?q=Biomedical+scholarly+article+editing+and+sharing+using+holistic+semantic+uplifting+approach) — FLAIRS |
+| 2022 | [A Sociotechnical Framework for Semantic Biomedical Content Authoring and Publishing](https://scholar.google.com/scholar?q=A+Sociotechnical+Framework+for+Semantic+Biomedical+Content+Authoring+and+Publishing) — FLAIRS |
+| 2021 | [Semantically: A Framework for Structured Biomedical Content Authoring and Publishing](https://ceur-ws.org/Vol-2980/paper367.pdf) — ISWC |
+
+[KG4Bio: knowledge representation for content authoring](https://github.com/bukharilab/KG4BioMedCntnAuthoring). Original installation instructions and screenshots are preserved below; historical dependencies have not been retested.
+
+---
+
 
 # goSemantically Information Reterivial Solution
 
